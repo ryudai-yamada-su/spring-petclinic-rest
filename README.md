@@ -217,6 +217,8 @@ PetHotelStay
 
 このハンズオンは、**6つの工程（Phase 1-6）**に分かれており、各工程ごとに **Issue → 作業 → PR → 承認 → マージ** のサイクルを繰り返します。
 
+**📥 draw.io形式**: このダイアグラムは [issue-driven-development-workflow.drawio](issue-driven-development-workflow.drawio) として、draw.ioにインポート可能なXML形式でも利用できます。
+
 ```mermaid
 flowchart TD
     Start(["スタート"]) --> P1_Start["Phase 1: 要求開発"]
@@ -305,6 +307,8 @@ flowchart TD
 ## 📊 工程別ワークフロー
 
 このハンズオンは、6つの工程（Phase）に分かれており、各工程ごとに Issue を作成して進めます：
+
+**📥 draw.io形式**: このダイアグラムは [phase-workflow.drawio](phase-workflow.drawio) として、draw.ioにインポート可能なXML形式でも利用できます。
 
 ```mermaid
 flowchart TD

@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net" modified="2026-02-17T03:07:59.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram name="Phase Workflow" id="phase-workflow">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Phase 1 -->
+        <mxCell id="p1" value="Phase 1&lt;br&gt;要求開発" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 2 -->
+        <mxCell id="p2" value="Phase 2&lt;br&gt;基本設計" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="280" y="100" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 3 -->
+        <mxCell id="p3" value="Phase 3&lt;br&gt;詳細設計" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="480" y="100" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 4 -->
+        <mxCell id="p4" value="Phase 4&lt;br&gt;実装と単体テスト" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="80" y="260" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 5 -->
+        <mxCell id="p5" value="Phase 5&lt;br&gt;統合テスト" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="280" y="260" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 6 -->
+        <mxCell id="p6" value="Phase 6&lt;br&gt;受け入れ/レビュー" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="480" y="260" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Done -->
+        <mxCell id="done" value="完了&lt;br&gt;全 Issue クローズ" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;fillColor=#4caf50;fontColor=#FFFFFF;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="280" y="420" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Edges with labels -->
+        <mxCell id="e1" value="Issue #1 作成・完了" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" edge="1" parent="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e2" value="Issue #2 作成（#1 を参照）・完了" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" edge="1" parent="1" source="p2" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e3" value="Issue #3 作成（#2 を参照）・完了" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;" edge="1" parent="1" source="p3" target="p4">
+          <mxGeometry x="-0.0667" y="10" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="230" />
+              <mxPoint x="150" y="230" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e4" value="Issue #4 作成（#3 を参照）・完了" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" edge="1" parent="1" source="p4" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e5" value="Issue #5 作成（#4 を参照）・完了" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;" edge="1" parent="1" source="p5" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e6" value="Issue #6 作成（#5 を参照）・完了" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;" edge="1" parent="1" source="p6" target="done">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="380" />
+              <mxPoint x="350" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Note box -->
+        <mxCell id="note" value="各工程の完了条件:&lt;br&gt;• 受け入れ基準が全て満たされている&lt;br&gt;• 次工程への引き継ぎ情報が明確&lt;br&gt;• Issue に成果物が記録されている" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fffacd;fontSize=11;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="680" y="100" width="260" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
