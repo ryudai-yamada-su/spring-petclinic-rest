@@ -13,6 +13,8 @@
 | **HANDS_ON_GUIDE.md** | メインガイド | 全参加者 |
 | **QUICK_REFERENCE.md** | コマンド・パス集 | 全参加者 |
 | **AGENT_PROMPT_GUIDE.md** | エージェント活用ガイド | 全参加者 |
+| **DRAWIO_QUICKREF.md** | draw.io図の使い方 | 全参加者 |
+| **DRAWIO_GUIDE.md** | draw.io詳細ガイド | 全参加者 |
 | **.github/ISSUE_TEMPLATE/*.yml** | 工程別Issue Formテンプレート（6種類） | 全参加者 |
 | **PR_TEMPLATE.md** | PR作成用テンプレート | 全参加者 |
 | **INSTRUCTOR_GUIDE.md** | 指導用ガイド | 講師のみ |
